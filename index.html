@@ -1,405 +1,439 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wan Harith Portfolio</title>
+    <style>
+      :root {
+        --primary: #0f172a;
+        --card-bg: #1e293b;
+        --accent: #38bdf8;
+        --text-main: #f8fafc;
+        --text-sub: #94a3b8;
+        --border: #334155;
+      }
 
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+      /* General Body */
+      body {
+        font-family: "Times New Roman", Times, serif;
+        background-color: var(--primary);
+        color: var(--text-main);
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+      }
 
-<title>Wan Harith Portfolio</title>
+      /* Header */
+      header {
+        background-color: rgba(15, 23, 42, 0.95);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
 
-<style>
+      nav {
+        max-width: 900px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px;
+      }
 
-:root {
-    --primary: #0f172a;
-    --card-bg: #1e293b;
-    --accent: #38bdf8;
-    --text-main: #f8fafc;
-    --text-sub: #94a3b8;
-    --border: #334155;
-}
+      .nav-logo {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--accent);
+        text-decoration: none;
+      }
 
-/* General Body */
-body {
-    font-family: "Times New Roman", Times, serif;
-    background-color: var(--primary);
-    color: var(--text-main);
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
-}
-/* Header */
-header {
-    background-color: rgba(15, 23, 42, 0.95);
-    border-bottom: 1px solid var(--border);
-    padding: 1rem 0;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        margin: 0;
+        padding: 0;
+      }
 
-nav {
-    max-width: 900px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 20px;
-}
+      .nav-links a {
+        color: var(--text-sub);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
 
-.nav-logo {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--accent);
-    text-decoration: none;
-}
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--accent);
+      }
 
-.nav-links {
-    list-style: none;
-    display: flex;
-    gap: 20px;
-    margin: 0;
-    padding: 0;
-}
+      .nav-links a:focus-visible,
+      .btn-link:focus-visible,
+      #playMusic:focus-visible,
+      .social-links a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
 
-.nav-links a {
-    color: var(--text-sub);
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.2s;
-}
+      /* Main Container */
+      .container {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
 
-.nav-links a:hover,
-.nav-links a.active {
-    color: var(--accent);
-}
+      /* Card */
+      .card {
+        background-color: var(--card-bg);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 30px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+      }
 
-/* Main Container */
-.container {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 0 20px;
-}
+      /* Profile Image */
+      .profile-img-container {
+        text-align: center;
+        margin-bottom: 20px;
+      }
 
-/* Card */
-.card {
-    background-color: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 30px;
-    margin-bottom: 30px;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
-}
+      .profile-img-container img {
+        border-radius: 12px;
+        border: 3px solid var(--accent);
+        object-fit: cover;
+        box-shadow: 0 4px 10px rgba(56, 189, 248, 0.2);
+      }
 
-/* Profile Image */
-.profile-img-container {
-    text-align: center;
-    margin-bottom: 20px;
-}
+      /* Headings */
+      h1 {
+        color: var(--accent);
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 10px;
+        margin-top: 0;
+        text-align: center;
+      }
 
-.profile-img-container img {
-    border-radius: 12px;
-    border: 3px solid var(--accent);
-    object-fit: cover;
-    box-shadow: 0 4px 10px rgba(56, 189, 248, 0.2);
-}
+      h2 {
+        color: var(--text-main);
+        font-size: 2rem;
+        font-family: "Times New Roman", Times, serif;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 10px;
+        margin-top: 0;
+        text-align: center;
+      }
 
-/* Headings */
-h1 {
-    color: var(--accent);
-    border-bottom: 2px solid var(--border);
-    padding-bottom: 10px;
-    margin-top: 0;
-    text-align: center;
-}
+      .tagline {
+        color: var(--accent);
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-align: center;
+        margin: 0 0 12px;
+      }
 
-h2 {
-    color: var(--text-main);
-    font-size: 2rem;
-    font-family: "Times New Roman", Times, serif;
-    border-bottom: 2px solid var(--border);
-    padding-bottom: 10px;
-    margin-top: 0;
-    text-align: center;
-}
+      /* Information List */
+      .info-list {
+        margin-top: 20px;
+      }
 
-/* Information List */
-.info-list p {
-    margin: 8px 0;
-    font-size: 1rem;
-    color: var(--text-sub);
-}
+      .info-list p {
+        margin: 8px 0;
+        font-size: 1rem;
+        color: var(--text-sub);
+      }
 
-.info-list b {
-    color: var(--text-main);
-}
+      .info-list b {
+        color: var(--text-main);
+      }
 
-/* Notes Header */
-.notes-header {
-    background-color: var(--accent);
-    color: #990033;
-    padding: 10px 15px;
-    border-radius: 6px;
-    margin-top: 25px;
-    text-align: center;
-}
+      /* Notes Header */
+      .notes-header {
+        background-color: var(--accent);
+        color: var(--primary);
+        border-bottom: none;
+        padding: 10px 15px;
+        border-radius: 6px;
+        margin-top: 25px;
+        text-align: center;
+      }
 
-/* Action Buttons */
-.btn-link {
-    display: inline-block;
-    background-color: var(--accent);
-    color: var(--primary);
-    padding: 10px 20px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 15px;
-    transition: opacity 0.2s;
-}
+      /* Action Buttons */
+      .btn-group {
+        text-align: center;
+        margin-top: 10px;
+      }
 
-.btn-link:hover {
-    opacity: 0.9;
-}
+      .btn-link {
+        display: inline-block;
+        background-color: var(--accent);
+        color: var(--primary);
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 15px 6px 0;
+        transition: opacity 0.2s;
+      }
 
-hr {
-    border: 0;
-    height: 1px;
-    background: var(--border);
-    margin: 30px 0;
-}
+      .btn-link:hover {
+        opacity: 0.9;
+      }
 
-/* Music Player */
-.music-player-background {
-    text-align: center;
-    margin-top: 20px;
-    padding: 15px;
-    background-color: rgba(15, 23, 42, 0.6);
-    border-radius: 8px;
-    border: 1px solid var(--border);
-}
+      hr {
+        border: 0;
+        height: 1px;
+        background: var(--border);
+        margin: 30px 0;
+      }
 
-.music-player-background p {
-    color: var(--text-sub);
-    font-size: 0.9rem;
-    margin-bottom: 8px;
-}
+      /* Music Player */
+      .music-player-background {
+        text-align: center;
+        margin-top: 20px;
+        padding: 15px;
+        background-color: rgba(15, 23, 42, 0.6);
+        border-radius: 8px;
+        border: 1px solid var(--border);
+      }
 
-#playMusic {
-    background-color: var(--accent);
-    color: var(--primary);
-    border: none;
-    padding: 10px 20px;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-}
+      .music-player-background p {
+        color: var(--text-sub);
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+      }
 
-#playMusic:hover {
-    opacity: 0.85;
-}
+      #playMusic {
+        background-color: var(--accent);
+        color: var(--primary);
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        font-weight: bold;
+        cursor: pointer;
+      }
 
-/* Footer */
-footer {
-    text-align: center;
-    padding: 20px;
-    color: var(--text-sub);
-}
+      #playMusic:hover {
+        opacity: 0.85;
+      }
 
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .container {
-        margin: 20px auto;
-    }
-
-    .card {
+      /* Footer */
+      footer {
+        text-align: center;
         padding: 20px;
-    }
-}
+        color: var(--text-sub);
+      }
 
-</style>
-</head>
+      footer p {
+        margin: 6px 0;
+      }
 
-<body>
-
-<!-- Header and Navigation -->
-<header>
-<nav>
-
-<a href="index.html" class="nav-logo">
-Wan Harith Portfolio
-</a>
-
-<ul class="nav-links">
-<li><a href="index.html" class="active">About Me</a></li>
-<li><a href="education.html">Education</a></li>
-<li><a href="work.html">Work Experience</a></li>
-<li><a href="profesional.html">Professionalism</a></li>
-<li><a href="picture.html">Appendinces</a></li>
-</ul>
-
-</nav>
-</header>
-
-<div class="container">
-
-<div class="card">
-
-<h1><i><b>Biodata</b></i></h1>
-
-<div class="profile-img-container">
-    <img src="wh.png"
-         width="250"
-         height="250"
-         alt="Profile picture">
-</div>
-
-<!-- Background Music -->
-<div class="music-player-background">
-
-<p>🎵 Background Music</p>
-
-<audio id="bgMusic" autoplay loop preload="auto">
-<source src="in love.mp3" type="audio/mpeg">
-Your browser does not support the audio element.
-</audio>
-
-<button id="playMusic" type="button">
-    Play Music
-</button>
-
-</div>
-
-<!-- Biodata Information -->
-<div class="info-list">
-
-<p><b>Name:</b> Wan Harith Bin Mohd Shaiful</p>
-<p><b>Gender:</b> Male</p>
-<p><b>Age:</b> 21 Years Old</p>
-<p><b>Race:</b> Malay</p>
-<p><b>Religion:</b> Islam</p>
-<p><b>University:</b> Universiti Teknologi MARA</p>
-<p><b>Faculty:</b> Information Science (Hon.s) Information Management System</p>
-
-</div>
-
-<hr>
-
-<!-- Personal Introduction -->
-<h2>
-<mark>
-<b>Building My Future Through Hard Work and Determination</b>
-</mark>
-</h2>
-
-<p>
-Passionate, hardworking, and dedicated individual with a strong
-commitment to continuous learning and self-improvement. Through
-my Diploma studies and ongoing Degree programme, expected to be
-completed in 2030, I aim to strengthen my knowledge, develop
-practical skills, and gain valuable experience. I am determined
-to grow professionally, overcome challenges, and work towards
-becoming a successful individual who contributes positively to
-my organisation.
-</p>
-
-<!-- Navigation Buttons -->
-<div style="text-align: center;">
-
-<a href="education.html" class="btn-link">
-Education</a>
-<a href="work.html" class="btn-link"> Work Experience</a>
-
-</div>
-
-<hr>
-
-<!-- Computer Software Section -->
-
-<h2 class="notes-header">
-<mark><b><i>Computer Software</i></b></mark>
-</h2>
-
-<div>
-
-<p><b>HTML</b>: HTML Element, Attribute, Value</p>
-
-<p><b>CSS</b>: Selector, Property, Value</p>
-
-<hr>
-
-</div>
-
-</div>
-
-<!-- Footer -->
-<footer>
-<i><b>Wan Harith Copyright</b></i>
-</footer>
-
-<!-- Music JavaScript -->
-<script>
-
-const audio = document.getElementById("bgMusic");
-const playButton = document.getElementById("playMusic");
-
-// Attempt autoplay when website opens
-window.addEventListener("load", async () => {
-
-    try {
-
-        await audio.play();
-
-        playButton.textContent = "Pause Music";
-
-        console.log("Music playing successfully!");
-
-    } catch (error) {
-
-        console.log("Autoplay blocked by browser.");
-
-        playButton.textContent = "Play Music";
-
-    }
-
-});
-
-// Play and Pause Button
-playButton.addEventListener("click", async () => {
-
-    try {
-
-        if (audio.paused) {
-
-            await audio.play();
-
-            playButton.textContent = "Pause Music";
-
-        } else {
-
-            audio.pause();
-
-            playButton.textContent = "Play Music";
-
+      /* Mobile Responsive */
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column;
+          gap: 15px;
         }
 
-    } catch (error) {
+        .nav-links {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 12px;
+        }
 
-        console.error("Music playback error:", error);
+        .container {
+          margin: 20px auto;
+        }
 
-    }
+        .card {
+          padding: 20px;
+        }
+      }
 
-});
+      /* Social Media Styling */
+      .social-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin: 20px 0 30px;
+      }
 
-</script>
-</body>
+      .social-links a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 45px;
+        height: 45px;
+        background: #1e293b;
+        color: #38bdf8;
+        font-size: 22px;
+        border-radius: 50%;
+        text-decoration: none;
+        transition: 0.3s ease;
+      }
+
+      .social-links a:hover {
+        background: #38bdf8;
+        color: #0f172a;
+        transform: translateY(-5px);
+      }
+    </style>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <nav aria-label="Primary Navigation">
+        <a href="index.html" class="nav-logo"> Wan Harith </a>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html" class="active">About Me</a>
+          </li>
+          <li>
+            <a href="education.html">Education</a>
+          </li>
+          <li>
+            <a href="work.html">Work Experience</a>
+          </li>
+          <li>
+            <a href="profesional.html">Professionalism</a>
+          </li>
+          <li>
+            <a href="picture.html">Appendinces</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="card" aria-labelledby="biodata-heading">
+        <h1 id="biodata-heading">Biodata</h1>
+        <div class="profile-img-container">
+          <img src="wh.png" width="250" height="250" alt="Portrait of Wan Harith Bin Mohd Shaiful">
+        </div>
+        <!-- Background Music -->
+        <div class="music-player-background">
+          <p>🎵 Background Music</p>
+          <audio id="bgMusic" loop preload="auto">
+            <source src="in%20love.mp3" type="audio/mpeg"> Your browser does not support the audio element.
+          </audio>
+          <button id="playMusic" type="button" aria-pressed="false"> Play Music </button>
+        </div>
+        <!-- Biodata Information -->
+        <div class="info-list">
+          <p>
+            <b>Name:</b> Wan Harith Bin Mohd Shaiful
+          </p>
+          <p>
+            <b>Gender:</b> Male
+          </p>
+          <p>
+            <b>Age:</b> 21 Years Old
+          </p>
+          <p>
+            <b>Race:</b> Malay
+          </p>
+          <p>
+            <b>Religion:</b> Islam
+          </p>
+          <p>
+            <b>University:</b> Universiti Teknologi MARA
+          </p>
+          <p>
+            <b>Faculty:</b> Information Science (Hon.s) Information Management System
+          </p>
+        </div>
+        <hr>
+        <!-- Personal Introduction -->
+        <p class="tagline">Building My Future Through Hard Work and Determination</p>
+        <p> Passionate, hardworking, and dedicated individual with a strong commitment to continuous learning and self-improvement. Through my Diploma studies and ongoing Degree programme, expected to be completed in 2030, I aim to strengthen my knowledge, develop practical skills, and gain valuable experience. I am determined to grow professionally, overcome challenges, and work towards becoming a successful individual who contributes positively to my organisation. </p>
+        <!-- Navigation Buttons -->
+        <div class="btn-group">
+          <a href="education.html" class="btn-link">Education</a>
+          <a href="work.html" class="btn-link">Work Experience</a>
+        </div>
+        <hr>
+        <!-- Computer Software Section -->
+        <h2 class="notes-header">Computer Software</h2>
+        <div>
+          <p>
+            <b>HTML</b>: HTML Element, Attribute, Value
+          </p>
+          <p>
+            <b>CSS</b>: Selector, Property, Value
+          </p>
+          <p>
+            <b>Python</b>: Programming, Application, System Function
+          </p>
+          <p>
+            <b>Streamlit</b>: Deploy Application, Management System
+          </p>
+        </div>
+      </section>
+      <!-- External Social Media Links -->
+      <div class="social-links" aria-label="Social Media Links">
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@_wanhrith?_r=1&_t=ZS-9BuIiz98515" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+          <i class="fab fa-tiktok" aria-hidden="true"></i>
+        </a>
+        <!-- YouTube -->
+        <a href="https://youtube.com/@wnharithhh?si=IKWsXJlI_65Sdcnz" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+          <i class="fab fa-youtube" aria-hidden="true"></i>
+        </a>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/share/1JyBixzdBS/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <i class="fab fa-facebook-f" aria-hidden="true"></i>
+        </a>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer>
+      <p>
+        <strong>© 2026 Wan Harith Portfolio. All Rights Reserved.</strong>
+      </p>
+      <p>
+        <strong>Designed & Developed by Wan Harith.</strong>
+      </p>
+      <p>
+        <strong>Showcasing my skills, experiences, projects, and continuous journey in learning and professional development.</strong>
+      </p>
+    </footer>
+    <!-- Music JavaScript -->
+    <script>
+      const audio = document.getElementById("bgMusic");
+      const playButton = document.getElementById("playMusic");
+
+      function syncButtonState() {
+        const isPlaying = !audio.paused;
+        playButton.textContent = isPlaying ? "Pause Music" : "Play Music";
+        playButton.setAttribute("aria-pressed", String(isPlaying));
+      }
+      // Attempt autoplay when website opens
+      window.addEventListener("load", async () => {
+        try {
+          await audio.play();
+          syncButtonState();
+        } catch (error) {
+          syncButtonState();
+        }
+      });
+      // Play and Pause Button
+      playButton.addEventListener("click", async () => {
+        try {
+          if (audio.paused) {
+            await audio.play();
+          } else {
+            audio.pause();
+          }
+          syncButtonState();
+        } catch (error) {
+          console.error("Music playback error:", error);
+        }
+      });
+    </script>
+  </body>
 </html>
